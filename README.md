@@ -1,4 +1,4 @@
-## Me. Leonardo C. J. Corvalan 🧬
+## Phd. Leonardo C. J. Corvalan 🧬
 
 🌳 Forest engineer\
 🧬 Master's degree in Genetics and Molecular Biology\
